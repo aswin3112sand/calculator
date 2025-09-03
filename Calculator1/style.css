@@ -1,0 +1,76 @@
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Calculator container */
+.calculator {
+  width: 340px;
+  background: #222;
+  border-radius: 20px;
+  padding: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* Display styling */
+.display {
+  height: 70px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-align: right;
+  padding: 15px;
+  border-radius: 12px;
+  background: #111;
+  color: #0f0; /* green digital look */
+  margin-bottom: 15px;
+  overflow-x: auto;
+}
+
+/* Button layout */
+button {
+  width: 70px;
+  height: 60px;
+  margin: 6px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  border-radius: 12px !important;
+  transition: transform 0.1s ease-in-out;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Specific button colors using bootstrap override */
+button.btn-outline-dark {
+  background: #333;
+  color: #fff;
+  border: none;
+}
+
+button.operator {
+  background: #ff9800;
+  color: #fff;
+  border: none;
+}
+
+button.memory {
+  background: #2196f3;
+  color: #fff;
+  border: none;
+}
+
+button.equal {
+  background: #4caf50;
+  color: #fff;
+  border: none;
+}
+
+button.clear {
+  background: #f44336;
+  color: #fff;
+  border: none;
+}
